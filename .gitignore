@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+
+# Database
+*.db
+*.db-journal
+
+# MIDI Extractor output folders
+/kick/
+/snare/
+/hat/
+/clap/
+/toms/
+/drum/
+/bass/
+/guitar/
+/lead/
+/chords/
+/keys/
+/piano/
+/synth/
+/pad/
+/arp/
+/strings/
+/flute/
+/brass/
+/organ/
+/vox/
+/pluck/
+/bell/
+/trumpet/
+/unknown/
